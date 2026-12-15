@@ -72,7 +72,7 @@ bounds.
 | | |
 |---|---|
 | Well posed | **yes** — total by construction |
-| Lower record | `Records/Lower/V008/` — beats V007 at witness `109` (trial claude-fable; based on V006, V007, 2026-09-24) |
+| Lower record | `Records/Lower/V009/` — beats V008 at witness `100` (Gonçalo Perdigão; based on V007, V008, 2026-12-15) |
 | Upper record | `Records/Upper/V005/` — beats V004 at witness `15` (trial claude-fable; based on V001, V003, V004, 2026-09-25) |
 | Live | yes |
 
@@ -93,6 +93,7 @@ The author is the `name` in the record's `metadata.toml`.
 | V006 | 2026-09-24 | trial claude-fable | 133 | 448 → 792 |
 | V007 | 2026-09-24 | trial claude-fable; based on V005, V006 | 40 | 115 → 127 |
 | V008 | 2026-09-24 | trial claude-fable; based on V006, V007 | 109 | 540 → 549 |
+| V009 | 2026-12-15 | Gonçalo Perdigão; based on V007, V008 | 100 | 467 → 486 |
 
 ### Upper
 

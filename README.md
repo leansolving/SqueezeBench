@@ -60,7 +60,7 @@ record history.
 | | | upper | [V007](SqueezeBench/Problems/Roth/Records/Upper/V007) | Baseline (by SB team) | claude-fable (autonomous) |
 | [Ruzsa–Szemerédi](SqueezeBench/Problems/RuzsaSzemeredi) | most triangles in a locally linear graph on `n` vertices | lower | [V010](SqueezeBench/Problems/RuzsaSzemeredi/Records/Lower/V010) | Gonçalo Perdigão | Codex (GPT-6) |
 | | | upper | [V008](SqueezeBench/Problems/RuzsaSzemeredi/Records/Upper/V008) | Baseline (by SB team) | claude-fable (autonomous) |
-| [`ex(n; C₄)`](SqueezeBench/Problems/ExC4) | most edges in an `n`-vertex graph with no 4-cycle | lower | [V008](SqueezeBench/Problems/ExC4/Records/Lower/V008) | Baseline (by SB team) | claude-fable (autonomous) |
+| [`ex(n; C₄)`](SqueezeBench/Problems/ExC4) | most edges in an `n`-vertex graph with no 4-cycle | lower | [V009](SqueezeBench/Problems/ExC4/Records/Lower/V009) | Gonçalo Perdigão | Codex (GPT-6) |
 | | | upper | [V005](SqueezeBench/Problems/ExC4/Records/Upper/V005) | Baseline (by SB team) | claude-fable (autonomous) |
 | [`ex(n; {C₃,C₄})`](SqueezeBench/Problems/ExGirthFive) | most edges in an `n`-vertex graph of girth at least 5 | lower | [V011](SqueezeBench/Problems/ExGirthFive/Records/Lower/V011) | Baseline (by SB team) | claude-fable (autonomous) |
 | | | upper | [V006](SqueezeBench/Problems/ExGirthFive/Records/Upper/V006) | Baseline (by SB team) | claude-fable (autonomous) |
