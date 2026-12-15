@@ -90,7 +90,7 @@ Both records are exact at `n = 2`, and the upper record is exact at `n = 3`.
 | | |
 |---|---|
 | Well posed | **yes** — `wellPosed` proved |
-| Lower record | `Records/Lower/V013/` — beats V012 at witness `14` (trial claude-fable; based on V007, V012, 2026-09-25) |
+| Lower record | `Records/Lower/V014/` — beats V013 at witness `7` (Gonçalo Perdigão; based on V008, V009, V011, V013, 2026-12-15) |
 | Upper record | `Records/Upper/V002/` — beats V001 at witness `5` (trial claude-fable; based on V001, 2026-09-25) |
 | Live | yes |
 
@@ -116,6 +116,7 @@ The author is the `name` in the record's `metadata.toml`.
 | V011 | 2026-09-25 | trial claude-fable; based on V001, V002, V003, V005, V008 | 8 | 102 → 282 |
 | V012 | 2026-09-25 | trial claude-fable; based on V006, V010 | 20 | 7569 → 7733 |
 | V013 | 2026-09-25 | trial claude-fable; based on V007, V012 | 14 | 640 → 647 |
+| V014 | 2026-12-15 | Gonçalo Perdigão; based on V008, V009, V011, V013 | 7 | 102 → 110 |
 
 ### Upper
 

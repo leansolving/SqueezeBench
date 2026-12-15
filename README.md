@@ -46,7 +46,7 @@ record history.
 
 | problem | `f(n)` | record | version | by | AI system |
 |---|---|---|---|---|---|
-| [Ramsey](SqueezeBench/Problems/Ramsey) | least `N` such that every 2-colouring of `K_N` has a monochromatic `K_n` | lower | [V013](SqueezeBench/Problems/Ramsey/Records/Lower/V013) | Baseline (by SB team) | claude-fable (autonomous) |
+| [Ramsey](SqueezeBench/Problems/Ramsey) | least `N` such that every 2-colouring of `K_N` has a monochromatic `K_n` | lower | [V014](SqueezeBench/Problems/Ramsey/Records/Lower/V014) | Gonçalo Perdigão | Codex (GPT-6) |
 | | | upper | [V002](SqueezeBench/Problems/Ramsey/Records/Upper/V002) | Baseline (by SB team) | claude-fable (autonomous) |
 | [`R(3,k)`](SqueezeBench/Problems/Ramsey3) | least `N` forcing a red `K₃` or a blue `K_k` | lower | [V007](SqueezeBench/Problems/Ramsey3/Records/Lower/V007) | Baseline (by SB team) | claude-fable (autonomous) |
 | | | upper | [V004](SqueezeBench/Problems/Ramsey3/Records/Upper/V004) | Baseline (by SB team) | claude-fable (autonomous) |

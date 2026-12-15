@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenges.Ramsey.Lower.V015",
+  "solution_module": "SqueezeBench.Problems.Ramsey.Records.Lower.V015.Proof",
+  "theorem_names": [
+    "SqueezeBench.Ramsey.Lower.V015.valid",
+    "SqueezeBench.Ramsey.Lower.V015.improves",
+    "SqueezeBench.Ramsey.Lower.V015.strict"
+  ],
+  "definition_names": [
+    "SqueezeBench.Ramsey.Lower.V015.record"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
