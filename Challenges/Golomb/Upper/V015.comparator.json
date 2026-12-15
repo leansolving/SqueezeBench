@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenges.Golomb.Upper.V015",
+  "solution_module": "SqueezeBench.Problems.Golomb.Records.Upper.V015.Proof",
+  "theorem_names": [
+    "SqueezeBench.Golomb.Upper.V015.valid",
+    "SqueezeBench.Golomb.Upper.V015.improves",
+    "SqueezeBench.Golomb.Upper.V015.strict"
+  ],
+  "definition_names": [
+    "SqueezeBench.Golomb.Upper.V015.record"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

@@ -94,7 +94,7 @@ upper record at `m = 5` and `m = 6` (the two patches).
 |---|---|
 | Well posed | **yes** — `wellPosed` proved |
 | Lower record | `Records/Lower/V008/` — beats V007 at witness `100` (trial claude-opus-5.5; based on V001, V006, V007, 2026-09-25) |
-| Upper record | `Records/Upper/V013/` — beats V012 at witness `81` (trial claude-fable; based on V007, 2026-09-24) |
+| Upper record | `Records/Upper/V014/` — beats V013 at witness `101` (Gonçalo Perdigão; based on V007, V013, 2026-12-15) |
 | Live | yes |
 
 ## Record history
@@ -119,6 +119,7 @@ The author is the `name` in the record's `metadata.toml`.
 | V011 | 2026-09-24 | trial claude-fable; based on V008, V009, V010 | 33 | 1183 → 1024 |
 | V012 | 2026-09-24 | trial claude-fable; based on V007 | 29 | 811 → 623 |
 | V013 | 2026-09-24 | trial claude-fable; based on V007 | 81 | 6480 → 5717 |
+| V014 | 2026-12-15 | Gonçalo Perdigão; based on V007, V013 | 101 | 10099 → 8897 |
 
 ### Lower
 

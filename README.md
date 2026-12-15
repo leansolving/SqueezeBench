@@ -53,7 +53,7 @@ record history.
 | [Schur](SqueezeBench/Problems/Schur) | largest `N` such that `{1,…,N}` splits into `k` sum-free parts | lower | [V003](SqueezeBench/Problems/Schur/Records/Lower/V003) | Baseline (by SB team) | claude-fable (autonomous) |
 | | | upper | [V003](SqueezeBench/Problems/Schur/Records/Upper/V003) | Baseline (by SB team) | claude-opus-5 (autonomous) |
 | [Golomb rulers](SqueezeBench/Problems/Golomb) | least length of a Golomb ruler with `m` marks | lower | [V008](SqueezeBench/Problems/Golomb/Records/Lower/V008) | Baseline (by SB team) | claude-opus-5.5 (autonomous) |
-| | | upper | [V013](SqueezeBench/Problems/Golomb/Records/Upper/V013) | Baseline (by SB team) | claude-fable (autonomous) |
+| | | upper | [V014](SqueezeBench/Problems/Golomb/Records/Upper/V014) | Gonçalo Perdigão | Codex (GPT-6) |
 | [Cap sets](SqueezeBench/Problems/CapSet) | largest cap in `F₃ⁿ` | lower | [V005](SqueezeBench/Problems/CapSet/Records/Lower/V005) | Baseline (by SB team) | claude-fable (autonomous) |
 | | | upper | [V008](SqueezeBench/Problems/CapSet/Records/Upper/V008) | Baseline (by SB team) | claude-fable (autonomous) |
 | [Roth](SqueezeBench/Problems/Roth) | largest subset of `{0,…,n−1}` with no 3-term arithmetic progression | lower | [V009](SqueezeBench/Problems/Roth/Records/Lower/V009) | Baseline (by SB team) | claude-fable (autonomous) |
