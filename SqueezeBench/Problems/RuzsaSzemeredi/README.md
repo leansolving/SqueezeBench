@@ -72,7 +72,7 @@ concrete, so `decide` settles them; monotonicity does the rest.
 | | |
 |---|---|
 | Well posed | **yes** — total by construction |
-| Lower record | `Records/Lower/V009/` — beats V008 at witness `15` (Pablo Manrique; based on V007, V008, 2026-10-02) |
+| Lower record | `Records/Lower/V010/` — beats V009 at witness `13` (Gonçalo Perdigão; based on V009, 2026-12-15) |
 | Upper record | `Records/Upper/V008/` — beats V007 at witness `40` (trial claude-fable; based on V001, V002, V003, V004, V005, V006, V007, 2026-09-25) |
 | Live | yes |
 
@@ -94,6 +94,7 @@ The author is the `name` in the record's `metadata.toml`.
 | V007 | 2026-09-25 | trial claude-fable; based on V006 | 729 | 7533 → 13608 |
 | V008 | 2026-09-25 | trial claude-fable; based on V006, V007 | 21 | 14 → 21 |
 | V009 | 2026-10-02 | Pablo Manrique; based on V007, V008 | 15 | 10 → 15 |
+| V010 | 2026-12-15 | Gonçalo Perdigão; based on V009 | 13 | 7 → 10 |
 
 ### Upper
 
