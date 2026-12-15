@@ -62,7 +62,7 @@ record history.
 | | | upper | [V008](SqueezeBench/Problems/RuzsaSzemeredi/Records/Upper/V008) | Baseline (by SB team) | claude-fable (autonomous) |
 | [`ex(n; C₄)`](SqueezeBench/Problems/ExC4) | most edges in an `n`-vertex graph with no 4-cycle | lower | [V009](SqueezeBench/Problems/ExC4/Records/Lower/V009) | Gonçalo Perdigão | Codex (GPT-6) |
 | | | upper | [V005](SqueezeBench/Problems/ExC4/Records/Upper/V005) | Baseline (by SB team) | claude-fable (autonomous) |
-| [`ex(n; {C₃,C₄})`](SqueezeBench/Problems/ExGirthFive) | most edges in an `n`-vertex graph of girth at least 5 | lower | [V011](SqueezeBench/Problems/ExGirthFive/Records/Lower/V011) | Baseline (by SB team) | claude-fable (autonomous) |
+| [`ex(n; {C₃,C₄})`](SqueezeBench/Problems/ExGirthFive) | most edges in an `n`-vertex graph of girth at least 5 | lower | [V012](SqueezeBench/Problems/ExGirthFive/Records/Lower/V012) | Codex (GPT-6) | Codex (GPT-6) |
 | | | upper | [V006](SqueezeBench/Problems/ExGirthFive/Records/Upper/V006) | Baseline (by SB team) | claude-fable (autonomous) |
 | [`ex(Qₙ, C₄)`](SqueezeBench/Problems/HypercubeC4) | most edges in a `C₄`-free subgraph of the `n`-cube | lower | [V008](SqueezeBench/Problems/HypercubeC4/Records/Lower/V008) | SB maintainers | claude-fable (trial) |
 | | | upper | [V007](SqueezeBench/Problems/HypercubeC4/Records/Upper/V007) | Baseline (by SB team) | claude-fable (autonomous) |
