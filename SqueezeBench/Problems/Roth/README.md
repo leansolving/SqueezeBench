@@ -63,7 +63,7 @@ Neither seed needed a witness construction: the lower record follows from `f 1 =
 | | |
 |---|---|
 | Well posed | **yes** — total by construction |
-| Lower record | `Records/Lower/V009/` — beats V008 at witness `8000` (trial claude-fable; based on V001, V002, V004, V005, V006, V007, V008, 2026-09-25) |
+| Lower record | `Records/Lower/V010/` — beats V009 at witness `233` (Gonçalo Perdigão; based on V004, V009, 2026-12-15) |
 | Upper record | `Records/Upper/V007/` — beats V006 at witness `100` (trial claude-fable; based on V002, V003, V004, V005, V006, 2026-09-25) |
 | Live | yes |
 
@@ -97,3 +97,4 @@ The author is the `name` in the record's `metadata.toml`.
 | V007 | 2026-09-25 | trial claude-fable; based on V001, V002, V003, V004, V005, V006 | 209 | 38 → 43 |
 | V008 | 2026-09-25 | trial claude-fable; based on V001, V002, V005, V006, V007 | 2187 | 176 → 190 |
 | V009 | 2026-09-25 | trial claude-fable; based on V001, V002, V004, V005, V006, V007, V008 | 8000 | 430 → 448 |
+| V010 | 2026-12-15 | Gonçalo Perdigão; based on V004, V009 | 233 | 44 → 46 |

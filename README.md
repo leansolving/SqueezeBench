@@ -56,7 +56,7 @@ record history.
 | | | upper | [V014](SqueezeBench/Problems/Golomb/Records/Upper/V014) | Gonçalo Perdigão | Codex (GPT-6) |
 | [Cap sets](SqueezeBench/Problems/CapSet) | largest cap in `F₃ⁿ` | lower | [V005](SqueezeBench/Problems/CapSet/Records/Lower/V005) | Baseline (by SB team) | claude-fable (autonomous) |
 | | | upper | [V008](SqueezeBench/Problems/CapSet/Records/Upper/V008) | Baseline (by SB team) | claude-fable (autonomous) |
-| [Roth](SqueezeBench/Problems/Roth) | largest subset of `{0,…,n−1}` with no 3-term arithmetic progression | lower | [V009](SqueezeBench/Problems/Roth/Records/Lower/V009) | Baseline (by SB team) | claude-fable (autonomous) |
+| [Roth](SqueezeBench/Problems/Roth) | largest subset of `{0,…,n−1}` with no 3-term arithmetic progression | lower | [V010](SqueezeBench/Problems/Roth/Records/Lower/V010) | Gonçalo Perdigão | Codex (GPT-6) |
 | | | upper | [V007](SqueezeBench/Problems/Roth/Records/Upper/V007) | Baseline (by SB team) | claude-fable (autonomous) |
 | [Ruzsa–Szemerédi](SqueezeBench/Problems/RuzsaSzemeredi) | most triangles in a locally linear graph on `n` vertices | lower | [V009](SqueezeBench/Problems/RuzsaSzemeredi/Records/Lower/V009) | Pablo Manrique | claude-opus-5.5 (autonomous) |
 | | | upper | [V008](SqueezeBench/Problems/RuzsaSzemeredi/Records/Upper/V008) | Baseline (by SB team) | claude-fable (autonomous) |
