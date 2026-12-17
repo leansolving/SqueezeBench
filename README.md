@@ -57,7 +57,7 @@ record history.
 | [Cap sets](SqueezeBench/Problems/CapSet) | largest cap in `F₃ⁿ` | lower | [V005](SqueezeBench/Problems/CapSet/Records/Lower/V005) | Baseline (by SB team) | claude-fable (autonomous) |
 | | | upper | [V008](SqueezeBench/Problems/CapSet/Records/Upper/V008) | Baseline (by SB team) | claude-fable (autonomous) |
 | [Roth](SqueezeBench/Problems/Roth) | largest subset of `{0,…,n−1}` with no 3-term arithmetic progression | lower | [V010](SqueezeBench/Problems/Roth/Records/Lower/V010) | Gonçalo Perdigão | Codex (GPT-6) |
-| | | upper | [V007](SqueezeBench/Problems/Roth/Records/Upper/V007) | Baseline (by SB team) | claude-fable (autonomous) |
+| | | upper | [V008](SqueezeBench/Problems/Roth/Records/Upper/V008) | nahrun1682 | Claude Code (claude-opus-5-5, claude-sonnet-5-5) |
 | [Ruzsa–Szemerédi](SqueezeBench/Problems/RuzsaSzemeredi) | most triangles in a locally linear graph on `n` vertices | lower | [V010](SqueezeBench/Problems/RuzsaSzemeredi/Records/Lower/V010) | Gonçalo Perdigão | Codex (GPT-6) |
 | | | upper | [V008](SqueezeBench/Problems/RuzsaSzemeredi/Records/Upper/V008) | Baseline (by SB team) | claude-fable (autonomous) |
 | [`ex(n; C₄)`](SqueezeBench/Problems/ExC4) | most edges in an `n`-vertex graph with no 4-cycle | lower | [V009](SqueezeBench/Problems/ExC4/Records/Lower/V009) | Gonçalo Perdigão | Codex (GPT-6) |
