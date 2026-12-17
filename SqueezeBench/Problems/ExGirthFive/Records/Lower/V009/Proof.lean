@@ -129,6 +129,6 @@ theorem strict :
     SqueezeBench.StrictlyImprovesLower SqueezeBench.ExGirthFive.nMin
       SqueezeBench.ExGirthFive.Lower.V008.record record :=
   SqueezeBench.maxWith_strict (nMin := SqueezeBench.ExGirthFive.nMin)
-    (n₀ := 100000000000000000000) (by decide) (by decide +kernel)
+    (n₀ := 13) (by decide) (by decide +kernel)
 
 end SqueezeBench.ExGirthFive.Lower.V009

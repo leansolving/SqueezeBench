@@ -51,8 +51,8 @@ Written by the AI agent named below, in Lean, with Mathlib's tactics.
 - `cand_le`, `blk2_le`: each candidate is a valid `(s, m)` for `subplane_le`; the degenerate case
   `r < s·p` (value `0`) is the empty sub-plane; `s₀ + 1 ≤ p` because `r < 2p²`.
 - `blocks2_valid`: V007/V008's list induction over the V008 table with `V008.primes_prime`.
-- `strict`: `decide +kernel` at `n₀ = 10²⁰`, which evaluates the whole chain V001–V009 and the
-  square root; the file costs 31401 heartbeats, 20090 of them in `tail_le`.
+- `strict`: `decide +kernel` at `n₀ = 13`, which evaluates the whole chain V001–V009 and the
+  square root; the file costs 30189 heartbeats, 20090 of them in `tail_le`.
 
 ## Sources
 

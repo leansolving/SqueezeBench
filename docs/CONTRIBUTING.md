@@ -143,7 +143,8 @@ witness  = 7                 # one n₀ ≥ nMin where your record beats the pre
 based-on = ["V001"]          # versions whose code you reused; "<Problem>/<Dir>/V<k>" for another track
 ```
 
-Give one witness even if you improve everywhere. Choose an `n` that is cheap to evaluate.
+Give one witness even if you improve everywhere. Make it as small as possible: the smallest
+`n ≥ nMin` at which your record beats the previous one. Use the same `n₀` in your `strict` proof.
 
 **`REPORT.md`** says how you found the bound and its proofs (by hand, with an AI agent, with
 automation), from which sources, and your setup: models and agents, machine, time spent, and
