@@ -1,0 +1,3 @@
+name     = "jawfish5-gif, with AI assistance from Grok Bot (Newton)"
+witness  = 168
+based-on = ["V001", "V004", "V005"]
